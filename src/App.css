@@ -1,0 +1,27 @@
+body{
+    padding: 20px;
+    margin: 0;
+    box-sizing: border-box;
+}
+li{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0;
+}
+li div:first-child{
+    display: flex;
+    gap: 10px;
+}
+.todo-list{
+    border: 3px solid rgb(134, 137, 165);
+    padding: 20px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    /* gap: 30px; */
+}
+.todo-list div{
+    display: flex;
+    gap: 10px;
+}
